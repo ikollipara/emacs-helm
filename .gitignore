@@ -2,3 +2,5 @@ straight/
 etc/
 var/
 eln-cache/
+elpa/
+tree-sitter
